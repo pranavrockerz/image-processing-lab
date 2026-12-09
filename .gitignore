@@ -1,0 +1,18 @@
+# Python virtual environments & caches
+.venv/
+venv/
+__pycache__/
+*.py[cod]
+*$py.class
+.pytest_cache/
+
+# OS & editor files
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/
+
+# Keep Streamlit theme config, dataset (data/fashion_mnist.npz), and trained model (models/)
+!.streamlit/config.toml
+!data/fashion_mnist.npz
+!models/
